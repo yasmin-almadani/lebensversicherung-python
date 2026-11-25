@@ -5,6 +5,10 @@ Barwerte, Nettoprämien, Deckungskapital und Sensitivitätsanalysen einer Risiko
 ## Ziel
 Ich wollte die Grundlogik der Lebensversicherungsmathematik verstehen und in Python sauber umsetzen: von der Sterbetafel über Barwerte und Prämien nach dem Äquivalenzprinzip bis zum Deckungskapital.
 
+## Dateien
+- `Lebensversicherung_Grundlagen.ipynb`: Jupyter Notebook mit Code, Ergebnissen und Erläuterungen
+- `sterbetafel_maennlich_2023_25.csv`: Destatis-Sterbetafel (Quelle siehe unten)
+
 ## Inhalt
 1. Sterbetafel (Gompertz-Makeham): mu, qx, px, lx, dx, Lebenserwartung
 2. Barwerte: Erlebensfall, Todesfall, temporäre und lebenslange Leibrente
@@ -15,6 +19,7 @@ Ich wollte die Grundlogik der Lebensversicherungsmathematik verstehen und in Pyt
 7. Datenbereinigung und Einbindung der Destatis-Sterbetafel 2023/25 (männlich)
 
 ## Ausgewählte Ergebnisse
+
 | Größe | Übungsmodell | Destatis männlich 2023/25 |
 |---|---|---|
 | Lebenserwartung bei Geburt | 80,28 Jahre | 78,82 Jahre |
@@ -42,9 +47,8 @@ Python, numpy, pandas, matplotlib, Jupyter Notebook
 Notebook und CSV-Datei im selben Ordner in Jupyter öffnen und alle Zellen von oben nach unten ausführen.
 
 ## Datenquelle
-Statistisches Bundesamt (Destatis), GENESIS-Online, Tabelle 12621-0001, Periodensterbetafel 2023/25, männlich. Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0), https://www.govdata.de/dl-de/by-2-0. Die Daten wurden bereinigt und weiterverarbeitet.
+Statistisches Bundesamt (Destatis), GENESIS-Online, Tabelle 12621-0001, Periodensterbetafel 2023/25, männlich (abgerufen am 28.10.2026). Datenlizenz Deutschland – Namensnennung – Version 2.0 (dl-de/by-2-0), https://www.govdata.de/dl-de/by-2-0. Die Daten wurden bereinigt und weiterverarbeitet.
 
 ## Autorin
 Yasmin Al Madani, M.Sc. Mathematik (Schwerpunkt Stochastik), Duisburg
 LinkedIn: https://www.linkedin.com/in/ynalmadani/
-17.11.2026
